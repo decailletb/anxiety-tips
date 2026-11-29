@@ -1,7 +1,7 @@
 ---
 title: "Lectures recommandées"
 order: 10
-summary: "Six livres à utiliser comme réserves d'exercices, surtout pour décrocher des ruminations et des soucis."
+summary: "Des livres à utiliser comme réserves d'exercices contre les ruminations et les soucis, et quelques lectures plus légères, avec de l'humour."
 ---
 
 ## En bref
@@ -62,6 +62,42 @@ Benjamin Putois et Mélinée Chapoutot, Odile Jacob.
 - **Commence par** les exercices pour accueillir les pensées et les sensations de la nuit, sans lutter.
 - [Voir sur Ex Libris](https://www.exlibris.ch/fr/livres/livres-francais/x/x/id/9782415004897/)
 
+## Pour plus de légèreté
+
+Des livres plus courts, avec des dessins ou de l'humour. Ils ne remplacent pas les exercices ci-dessus. Ils aident à voir la boucle avec un sourire, et à lâcher la quête du « bonheur permanent ». À feuilleter un jour calme, pour le plaisir, pas pour chercher une réponse.
+
+### Le piège du bonheur, édition illustrée
+
+Russ Harris et Bev Aisbett, Éditions de l'Homme.
+
+- **Pour** retrouver les idées du *Piège du bonheur* en version dessinée, plus légère et plus rapide à lire.
+- **Commence par** les pages sur les pensées qu'on regarde passer sans les suivre.
+- [Voir sur Ex Libris](https://www.exlibris.ch/fr/livres/livres-francais/x/x/id/9782761939720/) (délai de livraison de plusieurs semaines)
+
+### Petit manuel de non-développement personnel
+
+Alberto Montt, çà et là.
+
+- **Pour** rire gentiment de l'injonction à être heureuse et épanouie tout le temps.
+- **Commence par** l'ouvrir au hasard : ce sont des dessins d'humour, une page à la fois.
+- [Voir chez l'éditeur](https://www.caetla.fr/Petit-manuel-de-non-developpement-personnel)
+
+### Anxiété chérie
+
+Alberto Montt, çà et là.
+
+- **Pour** voir l'anxiété en petit personnage envahissant et un peu ridicule, dans des dessins tendres.
+- **À savoir** : parfois temporairement indisponible. Ta librairie peut le commander avec l'ISBN 9782369902928.
+- [Voir chez l'éditeur](https://www.caetla.fr/Anxiete-cherie)
+
+### 50 exercices de TCC pour arrêter de ruminer
+
+Juliette Marty-Groleas, Eyrolles.
+
+- **Pour** des fiches d'exercices courtes, à piocher. Pas d'humour, mais très concret.
+- **Commence par** un seul exercice sur les ruminations, testé quelques jours.
+- [Voir sur Ex Libris](https://www.exlibris.ch/fr/livres/livres-francais/x/x/id/9782416018664/)
+
 ### À sauter dans ces livres
 
 - Toute réduction du temps passé au lit (livres sur le sommeil).
@@ -73,10 +109,12 @@ Benjamin Putois et Mélinée Chapoutot, Odile Jacob.
 
 - Un livre, c'est une réserve d'exercices, pas un devoir.
 - Pour la rumination et les soucis : commence par Harris, puis Ladouceur.
+- Pour le besoin de certitude : Ladouceur. Pour sourire : Harris illustré ou Alberto Montt.
 - Un exercice à la fois, testé un jour calme avant de servir pendant une phase.
 - Saute sans hésiter ce qui ne te convient pas.
 
 ## Sources
 
 - [Ex Libris](https://www.exlibris.ch/) : fiches des livres (liens ci-dessus) (FR)
+- [Éditions çà et là](https://www.caetla.fr/) : fiches des livres d'Alberto Montt (liens ci-dessus) (FR)
 - [Payot – Libérez-vous de vos insomnies](https://payot.ch/p/liberez-vous-de-vos-insomnies-9782415004897) (FR)
