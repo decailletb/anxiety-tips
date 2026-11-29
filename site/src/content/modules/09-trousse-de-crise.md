@@ -81,6 +81,7 @@ Quand tu tournes en rond, choisir quoi faire est difficile. Une trousse prépar�
 - Garde-la à un tap, sur l'écran d'accueil, avec ton message pour toi et tes contacts.
 - Tu n'as pas à faire taire tes pensées. Juste à ne pas les suivre.
 - Pour repérer une phase qui commence : le module [Repérer les signaux précoces](../02-signaux-precoces/).
+- Quand tu veux être sûre de ce que tu ressens : [La quête de certitude](../13-quete-de-certitude/), avec des cartes à recopier.
 
 ## Sources
 

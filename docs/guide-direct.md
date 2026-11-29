@@ -768,6 +768,89 @@ Alors on mise sur de la **légèreté** quand ça revient (des mots courts prép
 
 ---
 
+## La quête de certitude
+
+Dans plein de domaines, tu es détendue. Avec **ce que tu ressens**, tu veux être sûre : « Est-ce normal ? Est-ce que ça va durer ? Est-ce que j'aime vraiment… ? Est-ce que ça me plaît vraiment ? »
+
+Les sujets changent, la question reste : « Est-ce que c'est le bon sentiment ? » C'est l'**intolérance à l'incertitude** : une habitude, pas un défaut.
+
+Ce qui l'entretient : prendre ses émotions pour des preuves, rendre des verdicts (même rassurants), se surveiller. Le but n'est pas de faire taire la sentinelle, mais de l'entendre sans lui obéir.
+
+#### Elle redescendra toute seule
+
+**Pourquoi ça t'aide :** une émotion laissée tranquille monte, plafonne, redescend. C'est l'enquête qui la fait durer.
+
+**Comment :**
+1. Nomme-la en un mot, situe-la dans ton corps.
+2. « Elle est là. Elle redescendra toute seule. »
+3. Continue avec elle. Ne vérifie pas si elle est partie.
+
+**Quand :** au premier signe d'une émotion désagréable.
+
+#### Pas besoin de preuve
+
+**Pourquoi ça t'aide :** chercher une preuve, même positive, garde le procès ouvert.
+
+**Comment :**
+1. Repère le « donc ».
+2. « Pas besoin de preuve. » Si ça insiste : « Peut-être, peut-être pas. Je n'ai pas besoin de savoir maintenant. »
+3. Reviens à ce que tu fais.
+
+**Quand :** chaque fois qu'un verdict arrive, dans un sens ou dans l'autre.
+
+#### Ce que je fais, pas ce que je ressens
+
+**Pourquoi ça t'aide :** les émotions, c'est la météo. Ce qui compte se voit dans tes actes.
+
+**Comment :**
+1. Remplace « qu'est-ce que je ressens pour… ? » par « qu'est-ce que je fais pour ce qui compte ? ».
+2. Choisis une petite action concrète pour aujourd'hui, et fais-la.
+
+**Quand :** pour les questions de lien et de « est-ce que je veux vraiment ».
+
+#### Merci, la sentinelle
+
+**Pourquoi ça t'aide :** la combattre ou discuter avec elle la relance.
+
+**Comment :**
+1. « Merci de veiller. C'est juste de la fatigue. Pas une phase. » Une fois, sans argumenter.
+2. Pose ton attention sur un détail concret autour de toi.
+3. Si un souvenir remonte : « C'est le souvenir, pas la phase. »
+
+**Quand :** chaque fois que tu l'entends.
+
+#### Retourner la caméra
+
+**Pourquoi ça t'aide :** avec les autres, te regarder t'empêche d'être là.
+
+**Comment :**
+1. Cherche un détail chez l'autre.
+2. Si tu as peu d'énergie, annonce : « Je suis en mode calme ce soir. »
+3. Laisse les silences aux autres.
+
+**Quand :** au travail, en famille, entre amis.
+
+#### Arrêter de chercher le truc qui fera du bien
+
+**Pourquoi ça t'aide :** poursuivre le bien-être, ou vérifier « est-ce que ça me plaît vraiment ? », l'éloigne.
+
+**Comment :**
+1. Repère « ça va me faire du bien de… ».
+2. Fais la chose qui est devant toi. Si la question revient : « Je verrai à la fin. »
+3. Si une idée te tente vraiment, un seul premier pas concret.
+
+**Quand :** pendant les activités et quand tu planifies ton mieux-être.
+
+**Cartes pour ton carnet** (à recopier, une par page) : la règle de base (« Je n'enquête pas. Je ne rends pas de verdict. Je continue. ») ; une émotion arrive ; un « donc » arrive ; la question du lien ; la sentinelle ; une pensée forte (« Pas vraie pour autant ») ; avec les autres ; « ça va me faire du bien de… » ; coup de mou ; mes trois phrases ; ce que j'arrête ; le vrai objectif. Texte complet dans le module du site.
+
+**À retenir**
+
+- Reconnaître la question suffit. Pas besoin de répondre.
+- Une émotion n'est pas une preuve. Elle passe.
+- Le plaisir arrive quand tu es absorbée, pas quand tu le vérifies.
+
+---
+
 ## Repérer les signaux précoces
 
 Le déclencheur d'une phase reste souvent inconnu. Mais l'**entrée dans le mode rumination**, elle, se repère : de petits changements discrets, souvent les mêmes d'une phase à l'autre. Les voir tôt, c'est pouvoir sortir tes outils tôt.
@@ -1008,6 +1091,15 @@ Le contenu de ce guide est une reformulation libre. Les liens ci-dessous permett
 - [LaFreniere & Newman 2020 – Exposing worry's deceit (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233480) (EN)
 - [Eysenck et al. 2007 – Anxiety and cognitive performance (PDF)](https://tu-dresden.de/mn/psychologie/allgpsy/ressourcen/dateien/lehre/pruefungsliteratur_KN_2013/Eysenck-2007.pdf?lang=de) (EN)
 - [Greater Good in Action (UC Berkeley) – Self-compassionate letter](https://ggia.berkeley.edu/practice/self_compassionate_letter) (EN)
+
+### La quête de certitude
+
+- [Odile Jacob – Ladouceur, Bélanger, Léger : Arrêtez de vous faire du souci pour tout et pour rien](https://www.odilejacob.fr/catalogue/psychologie/developpement-personnel/arretez-de-vous-faire-du-souci-pour-tout-et-pour-rien_9782738113139.php) (FR)
+- [OCD Action – Reassurance](https://ocdaction.org.uk/resources/reassurance/) (EN)
+- [Mauss et al. 2011 – Can seeking happiness make people unhappy? (Emotion)](https://doi.org/10.1037/a0022010) (EN)
+- [Wang, Hagger & Chatzisarantis 2020 – Ironic effects of thought suppression (JCU)](https://researchonline.jcu.edu.au/60795/) (EN)
+- [ACBS – Exercices brefs de défusion, extrait de ACT Made Simple (R. Harris)](https://contextualscience.org/fr/node/7047) (ES)
+- [CISSS de l'Outaouais – Exposition aux situations anxiogènes (PDF)](https://cisss-outaouais.gouv.qc.ca/wp-content/uploads/2024/12/Exposition-aux-situations-anxiogenes-TAG-Fiche-C7.pdf) (FR)
 
 ### Repérer les signaux précoces
 

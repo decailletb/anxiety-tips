@@ -155,6 +155,7 @@ Le but ici n'est pas de ruminer exprès. C'est de constater, à petites doses, q
 - Une phrase-repère, un message pour toi : gardés sur la [trousse](../../trousse/), à un tap.
 - Penser n'est pas déclencher. Tes notes « prédiction contre réalité » te le montrent, petit à petit.
 - Quand ça va, des petits pas vers le sujet. Pendant une phase, ta trousse habituelle.
+- Si la boucle prend la forme « est-ce que c'est normal ce que je ressens ? » : [La quête de certitude](../13-quete-de-certitude/).
 
 ## Sources
 

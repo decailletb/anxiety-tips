@@ -85,6 +85,13 @@ Cadrage utilisateur (2026-11-06) : quand ça va, elle évite de repenser aux pha
 - [x] L3 Liens depuis modules 04, 09, 11 + guide Markdown
 - [x] L4 Relecture, build, fusion, déploiement
 
+### Phase 9 — Demande : « la quête de certitude » (trousse + cartes carnet)
+Cadrage utilisateur (2026-11-29, en conversation, rien de personnel dans le repo) : intolérance à l'incertitude centrée sur ses propres émotions ; émotions prises comme preuves (« je ressens X donc… ») ; verdicts rassurants qui gardent le « procès » ouvert ; auto-observation permanente (sentinelle) et en société (caméra sur soi) ; peur qu'une émotion négative dure / annonce une phase ; quête de bien-être et vérification du plaisir (« est-ce que ça me fait vraiment plaisir ? ») ; recherche de solutions/projets jamais lancés. Ressource : très détendue partout ailleurs (« elle redescendra toute seule »). Souhaits : outils, cartes à recopier dans un carnet, livres avec exercices, témoignages, humour.
+- [x] Q1 Module 13 « La quête de certitude » + section « Cartes pour ton carnet » (branche `feat/funny-lamport-0q6n0u`)
+- [x] Q2 Fiche `research/livres-legerete.md` (livres légers / humour / témoignages, FR, Suisse) → mise à jour module 10
+- [x] Q3 Liens depuis 09, 12 + guide Markdown ; relecture faite (research/relectures/module-13-quete-de-certitude.md) ; module 10 : section « Pour plus de légèreté » (Harris illustré, Montt ×2, Marty-Groleas ; Kotsou et Haines non repris : rupture / option)
+- [~] Q4 Branche poussée ; fusion dans main en attente de l'accord de l'utilisateur
+
 ## Décisions
 
 | Date | Décision | Raison |
@@ -107,9 +114,9 @@ Aucun.
 
 ## Reprise
 
-- Prochaine action : rien d'obligatoire ; voir « Idées d'amélioration ».
+- Prochaine action : Phase 9 Q4 — sur accord, fusionner `feat/funny-lamport-0q6n0u` dans main (--no-ff) et vérifier le déploiement. Points ouverts mineurs : guide sans résumé de « Pensée forte » et « Collection du soir ».
 - Fichiers : `docs/screenshots/`, `docs/qa-report.md`.
-- Branche active : `main`.
+- Branche active : `feat/funny-lamport-0q6n0u`.
 
 ## Rapport final
 
