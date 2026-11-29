@@ -768,6 +768,58 @@ Alors on mise sur de la **légèreté** quand ça revient (des mots courts prép
 
 ---
 
+## La quête de certitude
+
+Dans plein de domaines, tu es détendue. Avec **ce que tu ressens**, tu veux être sûre : « Est-ce normal ? Est-ce que ça va durer ? Est-ce que j'aime vraiment… ? Est-ce que ça me plaît vraiment ? » Les sujets changent, la question reste : « Est-ce que c'est le bon sentiment ? » C'est l'**intolérance à l'incertitude** : une habitude, pas un défaut.
+
+Ce qui l'entretient : prendre ses émotions pour des preuves, rendre des verdicts (même rassurants), se surveiller. Le but n'est pas de faire taire la sentinelle, mais de l'entendre sans lui obéir.
+
+#### Elle redescendra toute seule
+
+**Pourquoi :** une émotion laissée tranquille monte, plafonne, redescend. C'est l'enquête qui la fait durer.
+**Comment :** la nommer en un mot ; la situer dans le corps ; « Elle est là. Elle redescendra toute seule. » ; continuer avec elle ; ne pas vérifier si elle est partie.
+**Quand :** au premier signe d'une émotion désagréable.
+
+#### Pas besoin de preuve
+
+**Pourquoi :** chercher une preuve, même positive, garde le procès ouvert.
+**Comment :** repérer le « donc » ; « Pas besoin de preuve. » ; si ça insiste : « Peut-être, peut-être pas. Je n'ai pas besoin de savoir maintenant. » ; revenir à ce que tu fais.
+**Quand :** chaque fois qu'un verdict arrive, dans un sens ou dans l'autre.
+
+#### Ce que je fais, pas ce que je ressens
+
+**Pourquoi :** les émotions, c'est la météo ; ce qui compte se voit dans tes actes.
+**Comment :** remplacer « qu'est-ce que je ressens pour… ? » par « qu'est-ce que je fais pour ce qui compte ? » ; une petite action concrète aujourd'hui.
+**Quand :** pour les questions de lien et de « est-ce que je veux vraiment ».
+
+#### Merci, la sentinelle
+
+**Pourquoi :** la combattre ou discuter avec elle la relance.
+**Comment :** « Merci de veiller. C'est juste de la fatigue. Pas une phase. » Une fois, sans argumenter, puis un détail concret autour de toi. Si un souvenir remonte : « C'est le souvenir, pas la phase. »
+**Quand :** chaque fois que tu l'entends.
+
+#### Retourner la caméra
+
+**Pourquoi :** avec les autres, te regarder t'empêche d'être là.
+**Comment :** chercher un détail chez l'autre ; annoncer « je suis en mode calme ce soir » ; laisser les silences aux autres.
+**Quand :** au travail, en famille, entre amis.
+
+#### Arrêter de chercher le truc qui fera du bien
+
+**Pourquoi :** poursuivre le bien-être, ou vérifier « est-ce que ça me plaît vraiment ? », l'éloigne.
+**Comment :** repérer « ça va me faire du bien de… » ; faire la chose qui est devant toi ; « Je verrai à la fin » ; un seul premier pas concret si une idée tente vraiment.
+**Quand :** pendant les activités et quand tu planifies ton mieux-être.
+
+**Cartes pour ton carnet** (à recopier, une par page) : la règle de base (« Je n'enquête pas. Je ne rends pas de verdict. Je continue. ») ; une émotion arrive ; un « donc » arrive ; la question du lien ; la sentinelle ; une pensée forte (« Pas vraie pour autant ») ; avec les autres ; « ça va me faire du bien de… » ; coup de mou ; mes trois phrases ; ce que j'arrête ; le vrai objectif. Texte complet dans le module du site.
+
+**À retenir**
+
+- Reconnaître la question suffit. Pas besoin de répondre.
+- Une émotion n'est pas une preuve. Elle passe.
+- Le plaisir arrive quand tu es absorbée, pas quand tu le vérifies.
+
+---
+
 ## Repérer les signaux précoces
 
 Le déclencheur d'une phase reste souvent inconnu. Mais l'**entrée dans le mode rumination**, elle, se repère : de petits changements discrets, souvent les mêmes d'une phase à l'autre. Les voir tôt, c'est pouvoir sortir tes outils tôt.
