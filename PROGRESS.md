@@ -90,7 +90,7 @@ Cadrage utilisateur (2026-11-29, en conversation, rien de personnel dans le repo
 - [x] Q1 Module 13 « La quête de certitude » + section « Cartes pour ton carnet » (branche `feat/funny-lamport-0q6n0u`)
 - [x] Q2 Fiche `research/livres-legerete.md` (livres légers / humour / témoignages, FR, Suisse) → mise à jour module 10
 - [x] Q3 Liens depuis 09, 12 + guide Markdown ; relecture faite (research/relectures/module-13-quete-de-certitude.md) ; module 10 : section « Pour plus de légèreté » (Harris illustré, Montt ×2, Marty-Groleas ; Kotsou et Haines non repris : rupture / option)
-- [~] Q4 Branche poussée ; fusion dans main en attente de l'accord de l'utilisateur
+- [x] Q4 Fusion dans main (accord utilisateur 2026-11-29), déploiement lancé
 
 ## Décisions
 
@@ -114,9 +114,9 @@ Aucun.
 
 ## Reprise
 
-- Prochaine action : Phase 9 Q4 — sur accord, fusionner `feat/funny-lamport-0q6n0u` dans main (--no-ff) et vérifier le déploiement. Points ouverts mineurs : guide sans résumé de « Pensée forte » et « Collection du soir ».
+- Prochaine action : rien d'obligatoire. Points ouverts mineurs : guide sans résumé de « Pensée forte » et « Collection du soir ».
 - Fichiers : `docs/screenshots/`, `docs/qa-report.md`.
-- Branche active : `feat/funny-lamport-0q6n0u`.
+- Branche active : `main`.
 
 ## Rapport final
 
