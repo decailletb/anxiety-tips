@@ -21,7 +21,7 @@ Trois choses entretiennent la quête :
 
 1. **Prendre ses émotions pour des preuves.** « Il me manque, donc je l'aime. » « Je n'ai pas envie de parler, donc quelque chose ne va pas. » Or une émotion n'est pas un thermomètre fiable. Elle change avec la fatigue, la routine, le stress, les années.
 2. **Rendre des verdicts.** Même un verdict rassurant (« tu vois, tu l'aimes quand même ») garde le procès ouvert. La question reviendra demain.
-3. **Se surveiller.** Une petite sentinelle vérifie sans arrêt : « Comment je me sens ? Est-ce que je tire la tête ? Est-ce que c'est vraiment agréable ? » Surveiller une émotion la rend plus forte, et surveiller le plaisir l'empêche d'arriver. C'est comme vérifier toutes les 30 secondes si un spectacle comique est vraiment drôle.
+3. **Se surveiller.** Une petite sentinelle vérifie sans arrêt : « Comment je me sens ? Est-ce que je tire la tête ? Est-ce que c'est vraiment agréable ? » Surveiller une émotion la rend plus forte. Surveiller le plaisir l'empêche d'arriver : c'est comme vérifier toutes les 30 secondes si un spectacle comique est vraiment drôle.
 
 Le but n'est **pas** de faire taire la sentinelle. C'est de l'entendre **sans lui obéir**. Ça, tu peux le faire dès aujourd'hui. Et à force de ne plus lui donner de travail, elle baisse le volume.
 
@@ -71,7 +71,9 @@ La bonne nouvelle : tu sais déjà faire. Tu le fais ailleurs. Il s'agit de pren
 
 ### Merci, la sentinelle
 
-**Pourquoi ça t'aide :** après une phase difficile, l'esprit installe souvent une sentinelle pour voir venir la suivante. Elle te protège. Mais elle prend chaque coup de mou pour un signe d'alerte. Te battre contre elle (« tais-toi ! ») la relance. Discuter avec elle (« oui mais c'est normal parce que… ») aussi. La remercier une fois, puis passer à autre chose, la laisse sans travail.
+**Pourquoi ça t'aide :** après une phase difficile, l'esprit installe souvent une sentinelle pour voir venir la suivante. Elle te protège. Mais elle prend chaque coup de mou pour un signe d'alerte.
+
+Te battre contre elle (« tais-toi ! ») la relance. Discuter avec elle (« oui mais c'est normal parce que… ») aussi. La remercier une fois, puis passer à autre chose, la laisse sans travail.
 
 **Comment :**
 
@@ -111,7 +113,9 @@ La bonne nouvelle : tu sais déjà faire. Tu le fais ailleurs. Il s'agit de pren
 
 ### Arrêter de chercher le truc qui fera du bien
 
-**Pourquoi ça t'aide :** quand ça ne va pas trop, l'esprit cherche vite une solution : un nouveau sport, une activité, un livre qui va tout faire comprendre. L'idée soulage un instant, comme une réassurance, puis rien ne se passe, et on cherche autre chose. Et quand on fait enfin une activité, la question « est-ce que ça me fait vraiment plaisir ? » coupe le plaisir. Le bien-être n'arrive pas quand on le poursuit. Il arrive quand on est absorbée par ce qu'on fait.
+**Pourquoi ça t'aide :** quand ça ne va pas trop, l'esprit cherche vite une solution : un nouveau sport, une activité, un livre qui va tout faire comprendre. L'idée soulage un instant, comme une réassurance, puis rien ne se passe, et on cherche autre chose.
+
+Et quand on fait enfin une activité, la question « est-ce que ça me fait vraiment plaisir ? » coupe le plaisir. Le bien-être n'arrive pas quand on le poursuit. Il arrive quand on est absorbée par ce qu'on fait.
 
 **Comment :**
 
